@@ -30,6 +30,3 @@ I'm a final year B.Tech Computer Science student passionate about building real-
 
 ## ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://komarev.com/ghpvc/?username=avishitripathi&icon=0&color=0)](https://visitcount.itsvg.in)
